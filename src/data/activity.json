@@ -115,18 +115,5 @@
       "url": "https://www.goodreads.com/review/show/9120920169?utm_medium=api&utm_source=rss"
     },
     "rating": 3
-  },
-  {
-    "at": "2026-11-16T17:06:04.032Z",
-    "who": "Beylin",
-    "slug": "beylin",
-    "action": "finished",
-    "book": {
-      "title": "Soul Searching (Sweetwater Peak, #1)",
-      "author": "Lyla Sage",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1745798055l/230422842.jpg",
-      "url": "https://www.goodreads.com/review/show/9102356809?utm_medium=api&utm_source=rss"
-    },
-    "rating": 4
   }
 ]
