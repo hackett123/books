@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Timeline, { type TimelineFlank } from "../components/Timeline.astro";
+import TimelineSwitch from "../components/TimelineSwitch.astro";
 import { getReadBooks } from "../lib/library";
 import { getFriends } from "../lib/friends";
 import { withBase } from "../lib/url";
@@ -26,6 +27,7 @@ const flanks: TimelineFlank[] = friends.map((f, i) => ({
     <p class="intro__lede">
       Every book, pinned to when I finished it. Newest first.
     </p>
+    <TimelineSwitch current="books" />
   </section>
 
   <Timeline axis={axis} flanks={flanks} toggleLabel="Show friends' timelines" />

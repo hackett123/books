@@ -15,6 +15,7 @@
     "revise": "node scripts/revise-rating.mjs",
     "sync:friends": "node scripts/sync-friends.mjs",
     "enrich": "node scripts/enrich-openlibrary.mjs",
+    "manga": "node scripts/manga.mjs",
     "publish": "bash scripts/publish.sh"
   },
   "dependencies": {
@@ -26,7 +27,8 @@
     "astro-pagefind": "^2.0.0"
   },
   "devDependencies": {
-    "fast-xml-parser": "^4.5.1"
+    "fast-xml-parser": "^4.5.1",
+    "sharp": "^0.34.5"
   },
   "engines": {
     "node": ">=20.3.0"

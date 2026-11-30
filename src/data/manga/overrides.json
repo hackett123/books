@@ -1,0 +1,10 @@
+{
+  "_comment": "Hand corrections, keyed by series slug; they win over Wikipedia and survive `npm run manga -- refresh` (run it after editing). `chapters` maps volume -> [first, last] chapter. `numbering` is a note shown on the series page. `author` replaces AniList's spelling.",
+  "assassination-classroom": { "author": "Yusei Matsui" },
+  "death-note": { "author": "Tsugumi Ohba & Takeshi Obata" },
+  "the-guy-she-was-interested-in-wasnt-a-guy-at-all": {
+    "_source": "Wikipedia lists only the print editions' 12 long chapters. These are the online installment numbers, taken by hand from MangaDex's chapter index (2026-11-29); single-sourced, so treat as approximate.",
+    "numbering": "Chapters use the online serialization's numbering, not the print volumes'. Volume boundaries are approximate.",
+    "chapters": { "1": [1, 37], "2": [38, 72], "3": [73, 112], "4": [113, 152] }
+  }
+}

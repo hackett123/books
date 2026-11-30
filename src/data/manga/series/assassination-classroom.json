@@ -1,0 +1,160 @@
+{
+  "slug": "assassination-classroom",
+  "title": "Assassination Classroom",
+  "author": "Yusei Matsui",
+  "ended": true,
+  "anilistId": 69883,
+  "source": {
+    "page": "List of Assassination Classroom chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 7,
+      "isbn": "9781421576077",
+      "cover": "/covers/manga/assassination-classroom/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 8,
+      "to": 16,
+      "isbn": "9781421576084",
+      "cover": "/covers/manga/assassination-classroom/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 17,
+      "to": 25,
+      "isbn": "9781421576091",
+      "cover": "/covers/manga/assassination-classroom/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 26,
+      "to": 34,
+      "isbn": "9781421576107",
+      "cover": "/covers/manga/assassination-classroom/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 35,
+      "to": 43,
+      "isbn": "9781421576114",
+      "cover": "/covers/manga/assassination-classroom/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 44,
+      "to": 52,
+      "isbn": "9781421576121",
+      "cover": "/covers/manga/assassination-classroom/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 53,
+      "to": 61,
+      "isbn": "9781421576138",
+      "cover": "/covers/manga/assassination-classroom/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 62,
+      "to": 70,
+      "isbn": "9781421582801",
+      "cover": "/covers/manga/assassination-classroom/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 71,
+      "to": 79,
+      "isbn": "9781421582818",
+      "cover": "/covers/manga/assassination-classroom/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 80,
+      "to": 88,
+      "isbn": "9781421583228",
+      "cover": "/covers/manga/assassination-classroom/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 89,
+      "to": 97,
+      "isbn": "9781421583235",
+      "cover": "/covers/manga/assassination-classroom/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 98,
+      "to": 106,
+      "isbn": "9781421583242",
+      "cover": "/covers/manga/assassination-classroom/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 107,
+      "to": 115,
+      "isbn": "9781421584447",
+      "cover": "/covers/manga/assassination-classroom/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 116,
+      "to": 124,
+      "isbn": "9781421585055",
+      "cover": "/covers/manga/assassination-classroom/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 125,
+      "to": 133,
+      "isbn": "9781421586410",
+      "cover": "/covers/manga/assassination-classroom/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 134,
+      "to": 142,
+      "isbn": "9781421590912",
+      "cover": "/covers/manga/assassination-classroom/16.webp"
+    },
+    {
+      "n": 17,
+      "from": 143,
+      "to": 151,
+      "isbn": "9781421590929",
+      "cover": "/covers/manga/assassination-classroom/17.webp"
+    },
+    {
+      "n": 18,
+      "from": 152,
+      "to": 160,
+      "isbn": "9781421590936",
+      "cover": "/covers/manga/assassination-classroom/18.webp"
+    },
+    {
+      "n": 19,
+      "from": 161,
+      "to": 169,
+      "isbn": "9781421593371",
+      "cover": "/covers/manga/assassination-classroom/19.webp"
+    },
+    {
+      "n": 20,
+      "from": 170,
+      "to": 177,
+      "isbn": "9781421593388",
+      "cover": "/covers/manga/assassination-classroom/20.webp"
+    },
+    {
+      "n": 21,
+      "from": 178,
+      "to": 180,
+      "isbn": "9781421593395",
+      "cover": "/covers/manga/assassination-classroom/21.webp"
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 ---
 // /year/<year> — the owner's "Year in Books" wrap-up. One page per year with
-// at least one dated read, so past years (2025, …) backfill automatically.
+// at least one dated book or manga read, so past years (2025, …) backfill automatically.
 // Friends get the same treatment at /friends/<slug>/year/<year>.
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import YearInBooks, { type YearBook } from "../../components/YearInBooks.astro";
+import MangaBlocks from "../../components/MangaBlocks.astro";
+import { getMangaYear, getMangaYears, plural } from "../../lib/manga";
 import { getReadBooks } from "../../lib/library";
 import { withBase } from "../../lib/url";
 
@@ -14,6 +16,7 @@ export async function getStaticPaths() {
       books
         .filter((b) => b.dateRead && !isNaN(b.dateRead.getTime()))
         .map((b) => b.dateRead!.getUTCFullYear())
+        .concat(getMangaYears())
     ),
   ].sort((a, b) => b - a);
   return years.map((year) => ({
@@ -28,7 +31,11 @@ interface Props {
 }
 const { year, years } = Astro.props;
 
-const books: YearBook[] = (await getReadBooks())
+const allBooks = await getReadBooks();
+const bookYears = new Set(allBooks.map((b) => b.dateRead?.getUTCFullYear()));
+const mangaOnlyYears = years.filter((y) => !bookYears.has(y));
+
+const books: YearBook[] = allBooks
   .filter((b) => b.dateRead && b.dateRead.getUTCFullYear() === year)
   .map((b) => ({
     title: b.title,
@@ -40,16 +47,45 @@ const books: YearBook[] = (await getReadBooks())
     dateRead: b.dateRead!,
     slug: b.slug,
   }));
+
+// Manga gets its own section and never counts toward the book numbers.
+const manga = getMangaYear(year);
+const heading = books.length > 0 ? `${year} in books` : `${year} in manga`;
 ---
 
 <BaseLayout
-  title={`${year} in books`}
-  description={`A year of reading: the ${books.length} books of ${year}.`}
+  title={heading}
+  description={
+    books.length > 0
+      ? `A year of reading: the ${books.length} books of ${year}.`
+      : `A year of reading: the manga of ${year}.`
+  }
 >
   <section class="measure">
     <p class="eyebrow"><a href={withBase("/stats")}>Stats</a> ›</p>
-    <h1>{year} in books</h1>
+    <h1>{heading}</h1>
   </section>
 
-  <YearInBooks year={year} years={years} books={books} basePath="/year" linkAuthors />
+  <YearInBooks year={year} years={years} books={books} basePath="/year" mangaOnlyYears={mangaOnlyYears} linkAuthors>
+    {
+      manga.blocks.length > 0 && (
+        <section class="measure manga" id="manga">
+          {books.length > 0 && <h2>Manga</h2>}
+          <p class="meta">
+            {manga.volumes > 0
+              ? `${plural(manga.volumes, "volume")} finished, counted separately from books.`
+              : "Nothing finished this year, but I was reading:"}
+          </p>
+          <MangaBlocks blocks={manga.blocks} year={year} heading={books.length > 0 ? "h3" : "h2"} />
+        </section>
+      )
+    }
+  </YearInBooks>
 </BaseLayout>
+
+<style>
+  .manga {
+    margin-top: var(--space-7);
+    scroll-margin-top: 6rem;
+  }
+</style>

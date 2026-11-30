@@ -1,0 +1,217 @@
+{
+  "slug": "jujutsu-kaisen",
+  "title": "Jujutsu Kaisen",
+  "author": "Gege Akutami",
+  "ended": true,
+  "anilistId": 101517,
+  "source": {
+    "page": "List of Jujutsu Kaisen chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 7,
+      "isbn": "9781974710027",
+      "cover": "/covers/manga/jujutsu-kaisen/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 8,
+      "to": 16,
+      "isbn": "9781974710034",
+      "cover": "/covers/manga/jujutsu-kaisen/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 17,
+      "to": 25,
+      "isbn": "9781974710041",
+      "cover": "/covers/manga/jujutsu-kaisen/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 26,
+      "to": 34,
+      "isbn": "9781974714803",
+      "cover": "/covers/manga/jujutsu-kaisen/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 35,
+      "to": 43,
+      "isbn": "9781974714810",
+      "cover": "/covers/manga/jujutsu-kaisen/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 44,
+      "to": 52,
+      "isbn": "9781974714827",
+      "cover": "/covers/manga/jujutsu-kaisen/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 53,
+      "to": 61,
+      "isbn": "9781974717118",
+      "cover": "/covers/manga/jujutsu-kaisen/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 62,
+      "to": 70,
+      "isbn": "9781974718719",
+      "cover": "/covers/manga/jujutsu-kaisen/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 71,
+      "to": 79,
+      "isbn": "9781974718726",
+      "cover": "/covers/manga/jujutsu-kaisen/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 80,
+      "to": 88,
+      "isbn": "9781974720750",
+      "cover": "/covers/manga/jujutsu-kaisen/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 89,
+      "to": 97,
+      "isbn": "9781974722846",
+      "cover": "/covers/manga/jujutsu-kaisen/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 98,
+      "to": 106,
+      "isbn": "9781974722853",
+      "cover": "/covers/manga/jujutsu-kaisen/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 107,
+      "to": 115,
+      "isbn": "9781974723423",
+      "cover": "/covers/manga/jujutsu-kaisen/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 116,
+      "to": 124,
+      "isbn": "9781974725328",
+      "cover": "/covers/manga/jujutsu-kaisen/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 125,
+      "to": 133,
+      "isbn": "9781974727100",
+      "cover": "/covers/manga/jujutsu-kaisen/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 134,
+      "to": 142,
+      "isbn": "9781974728985",
+      "cover": "/covers/manga/jujutsu-kaisen/16.webp"
+    },
+    {
+      "n": 17,
+      "from": 143,
+      "to": 152,
+      "isbn": "9781974732333",
+      "cover": "/covers/manga/jujutsu-kaisen/17.webp"
+    },
+    {
+      "n": 18,
+      "from": 153,
+      "to": 161,
+      "isbn": "9781974734399",
+      "cover": "/covers/manga/jujutsu-kaisen/18.webp"
+    },
+    {
+      "n": 19,
+      "from": 162,
+      "to": 171,
+      "isbn": "9781974736270",
+      "cover": "/covers/manga/jujutsu-kaisen/19.webp"
+    },
+    {
+      "n": 20,
+      "from": 172,
+      "to": 180,
+      "isbn": "9781974738748",
+      "cover": "/covers/manga/jujutsu-kaisen/20.webp"
+    },
+    {
+      "n": 21,
+      "from": 181,
+      "to": 190,
+      "isbn": "9781974741229",
+      "cover": "/covers/manga/jujutsu-kaisen/21.webp"
+    },
+    {
+      "n": 22,
+      "from": 191,
+      "to": 199,
+      "isbn": "9781974743414"
+    },
+    {
+      "n": 23,
+      "from": 200,
+      "to": 208,
+      "isbn": "9781974746293"
+    },
+    {
+      "n": 24,
+      "from": 209,
+      "to": 217,
+      "isbn": "9781974749485"
+    },
+    {
+      "n": 25,
+      "from": 218,
+      "to": 227,
+      "isbn": "9781974751884",
+      "cover": "/covers/manga/jujutsu-kaisen/25.webp"
+    },
+    {
+      "n": 26,
+      "from": 228,
+      "to": 236,
+      "isbn": "9781974754977",
+      "cover": "/covers/manga/jujutsu-kaisen/26.webp"
+    },
+    {
+      "n": 27,
+      "from": 237,
+      "to": 245,
+      "isbn": "9781974755592"
+    },
+    {
+      "n": 28,
+      "from": 246,
+      "to": 254,
+      "isbn": "9781974758906",
+      "cover": "/covers/manga/jujutsu-kaisen/28.webp"
+    },
+    {
+      "n": 29,
+      "from": 255,
+      "to": 263,
+      "isbn": "9781974762019"
+    },
+    {
+      "n": 30,
+      "from": 264,
+      "to": 271,
+      "isbn": "9781974763405"
+    }
+  ]
+}

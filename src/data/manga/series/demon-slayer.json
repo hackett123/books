@@ -1,0 +1,173 @@
+{
+  "slug": "demon-slayer",
+  "title": "Demon Slayer",
+  "author": "Koyoharu Gotouge",
+  "ended": true,
+  "anilistId": 87216,
+  "source": {
+    "page": "List of Demon Slayer: Kimetsu no Yaiba chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 7,
+      "isbn": "9781974700523",
+      "cover": "/covers/manga/demon-slayer/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 8,
+      "to": 16,
+      "isbn": "9781974700530",
+      "cover": "/covers/manga/demon-slayer/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 17,
+      "to": 25,
+      "isbn": "9781974700547",
+      "cover": "/covers/manga/demon-slayer/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 26,
+      "to": 34,
+      "isbn": "9781974700554",
+      "cover": "/covers/manga/demon-slayer/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 35,
+      "to": 43,
+      "isbn": "9781974700561",
+      "cover": "/covers/manga/demon-slayer/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 44,
+      "to": 52,
+      "isbn": "9781974700578",
+      "cover": "/covers/manga/demon-slayer/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 53,
+      "to": 61,
+      "isbn": "9781974704415",
+      "cover": "/covers/manga/demon-slayer/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 62,
+      "to": 70,
+      "isbn": "9781974704422",
+      "cover": "/covers/manga/demon-slayer/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 71,
+      "to": 79,
+      "isbn": "9781974704439",
+      "cover": "/covers/manga/demon-slayer/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 80,
+      "to": 88,
+      "isbn": "9781974704552",
+      "cover": "/covers/manga/demon-slayer/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 89,
+      "to": 97,
+      "isbn": "9781974706488",
+      "cover": "/covers/manga/demon-slayer/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 98,
+      "to": 106,
+      "isbn": "9781974711123",
+      "cover": "/covers/manga/demon-slayer/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 107,
+      "to": 115,
+      "isbn": "9781974711130",
+      "cover": "/covers/manga/demon-slayer/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 116,
+      "to": 124,
+      "isbn": "9781974711147",
+      "cover": "/covers/manga/demon-slayer/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 125,
+      "to": 133,
+      "isbn": "9781974714780",
+      "cover": "/covers/manga/demon-slayer/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 134,
+      "to": 142,
+      "isbn": "9781974714773",
+      "cover": "/covers/manga/demon-slayer/16.webp"
+    },
+    {
+      "n": 17,
+      "from": 143,
+      "to": 151,
+      "isbn": "9781974710614",
+      "cover": "/covers/manga/demon-slayer/17.webp"
+    },
+    {
+      "n": 18,
+      "from": 152,
+      "to": 160,
+      "isbn": "9781974717606",
+      "cover": "/covers/manga/demon-slayer/18.webp"
+    },
+    {
+      "n": 19,
+      "from": 161,
+      "to": 169,
+      "isbn": "9781974718115",
+      "cover": "/covers/manga/demon-slayer/19.webp"
+    },
+    {
+      "n": 20,
+      "from": 170,
+      "to": 178,
+      "isbn": "9781974720972"
+    },
+    {
+      "n": 21,
+      "from": 179,
+      "to": 187,
+      "isbn": "9781974721207",
+      "cover": "/covers/manga/demon-slayer/21.webp"
+    },
+    {
+      "n": 22,
+      "from": 188,
+      "to": 196,
+      "isbn": "9781974723416",
+      "cover": "/covers/manga/demon-slayer/22.webp"
+    },
+    {
+      "n": 23,
+      "from": 197,
+      "to": 205,
+      "isbn": "9781974723638",
+      "cover": "/covers/manga/demon-slayer/23.webp"
+    }
+  ]
+}

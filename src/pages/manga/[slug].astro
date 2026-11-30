@@ -1,0 +1,167 @@
+---
+// /manga/<series> — every volume, read or not. Volume links elsewhere land on
+// #vol-N here, which outlines that volume.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import MangaCover from "../../components/MangaCover.astro";
+import StarRating from "../../components/StarRating.astro";
+import { getMangaSeries, plural, volumesLabel, whenLabel, type MangaSeries } from "../../lib/manga";
+import { withBase } from "../../lib/url";
+
+export function getStaticPaths() {
+  return getMangaSeries().map((series) => ({ params: { slug: series.slug }, props: { series } }));
+}
+
+interface Props {
+  series: MangaSeries;
+}
+const { series: s } = Astro.props;
+const partial = s.volumes.filter((v) => v.state === "partial").length;
+const unread = s.volumes.length - s.readCount - partial;
+const history = s.sessions.slice().reverse();
+const facts = [
+  `${s.readCount} read`,
+  partial && `${partial} partly read`,
+  unread && `${unread} unread`,
+].filter(Boolean);
+---
+
+<BaseLayout title={`${s.title} (manga)`} description={`${s.title} by ${s.author}: which volumes I've read.`}>
+  <article data-pagefind-body data-pagefind-meta={`author:${s.author}`}>
+    <header class="measure">
+      <p class="eyebrow"><a href={withBase("/manga")}>Manga</a> ›</p>
+      <h1>{s.title}</h1>
+      <p class="byline">
+        {s.author} · {plural(s.volumes.length, "volume")}{s.ended ? "" : " so far"}
+      </p>
+      <p class="facts">
+        {s.status && <strong>{s.status}</strong>}
+        <span>{facts.join(" · ")}</span>
+        {s.rating && <StarRating rating={s.rating} size="1rem" />}
+      </p>
+      {s.note && <p>{s.note}</p>}
+
+      <h2 class="sub">Reading history</h2>
+      <ul class="history">
+        {
+          history.map((r) => (
+            <li>
+              <span class="history__when">{whenLabel(r)}</span>
+              <span>
+                Chapters {r.from}–{r.to} · {volumesLabel(r)}
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+      {s.numbering && <p class="meta">{s.numbering}</p>}
+    </header>
+
+    <section class="volumes" aria-labelledby="volumes" data-pagefind-ignore>
+      <h2 class="sub" id="volumes">All volumes</h2>
+      <ol class="grid">
+        {
+          s.volumes.map((v) => (
+            <li class="vol" id={`vol-${v.n}`}>
+              <MangaCover cover={v.cover} n={v.n} dim={v.state === "unread"} />
+              {v.state === "partial" && (
+                <span class="bar" aria-hidden="true">
+                  <span style={`width:${(v.done / v.total) * 100}%`} />
+                </span>
+              )}
+              <span class="vol__n">Vol. {v.n}</span>
+              <span class="vol__ch">Ch. {v.from}–{v.to}</span>
+              <span class:list={["vol__state", `vol__state--${v.state}`]}>
+                {v.state === "read" && "✓ Read"}
+                {v.state === "partial" && `${v.done}/${v.total} ch.`}
+                {v.state === "unread" && "Unread"}
+              </span>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .byline {
+    margin-bottom: var(--space-2);
+    font-size: var(--text-lg);
+    color: var(--color-muted);
+  }
+  .facts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+  }
+  .sub {
+    margin-top: var(--space-6);
+    font-size: var(--text-xl);
+  }
+  .history {
+    list-style: none;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+  }
+  .history li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-5);
+    padding: var(--space-3) 0;
+    border-bottom: var(--hairline);
+    font-size: var(--text-sm);
+  }
+  .history__when {
+    min-width: 8rem;
+    font-weight: var(--weight-medium);
+    color: var(--color-night);
+  }
+  .grid {
+    list-style: none;
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    gap: var(--space-5) var(--space-4);
+  }
+  .vol {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--text-xs);
+    line-height: var(--leading-snug);
+    font-variant-numeric: tabular-nums;
+    scroll-margin-top: 6rem; /* clear the sticky header */
+    border-radius: var(--radius);
+  }
+  .vol:target {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 6px;
+  }
+  .vol__n {
+    margin-top: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+  }
+  .vol__ch,
+  .vol__state {
+    color: var(--color-ink);
+  }
+  .vol__state--read {
+    font-weight: var(--weight-medium);
+  }
+  .bar {
+    display: block;
+    height: 4px;
+    margin-top: var(--space-2);
+    border-radius: 999px;
+    background: var(--color-faint);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--color-accent);
+  }
+</style>

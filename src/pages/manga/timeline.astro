@@ -1,0 +1,60 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import MangaBlocks from "../../components/MangaBlocks.astro";
+import TimelineSwitch from "../../components/TimelineSwitch.astro";
+import { endYear, getMangaBlocks, getMangaSeries } from "../../lib/manga";
+import { withBase } from "../../lib/url";
+
+const blocks = getMangaBlocks(); // newest first
+const years = [...new Set(blocks.map((b) => endYear(b.session)))];
+const undated = getMangaSeries().filter((s) => s.sessions.some((r) => !r.when)).length;
+---
+
+<BaseLayout title="Manga timeline" description="The manga I've read, roughly in order.">
+  <section class="measure">
+    <p class="eyebrow">Roughly in order</p>
+    <h1>Manga Timeline</h1>
+    <p class="lede">
+      Each stretch of reading, dated as closely as I remember and placed by when it ended.
+      Newest first.
+    </p>
+    <TimelineSwitch current="manga" />
+  </section>
+
+  {
+    years.map((year) => (
+      <section class="measure year">
+        <h2 class="year__label">
+          <a href={withBase(`/year/${year}#manga`)} aria-label={`${year} in review`}>{year}</a>
+        </h2>
+        <MangaBlocks blocks={blocks.filter((b) => endYear(b.session) === year)} />
+      </section>
+    ))
+  }
+
+  {
+    undated > 0 && (
+      <p class="measure meta">
+        Undated reading isn't shown here; it's all on the <a href={withBase("/manga")}>manga page</a>.
+      </p>
+    )
+  }
+</BaseLayout>
+
+<style>
+  .lede {
+    font-size: var(--text-lg);
+    color: var(--color-muted);
+  }
+  .year {
+    margin-top: var(--space-6);
+  }
+  .year__label {
+    margin: 0;
+    padding-bottom: var(--space-2);
+    border-bottom: var(--hairline);
+  }
+  .year__label a {
+    color: var(--color-night);
+  }
+</style>

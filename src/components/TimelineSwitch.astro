@@ -1,0 +1,47 @@
+---
+// Books / Manga switch. Two separate pages: manga dates are too rough to sit
+// on the book timeline's day-by-day axis.
+import { withBase } from "../lib/url";
+interface Props {
+  current: "books" | "manga";
+}
+const { current } = Astro.props;
+const tabs = [
+  { id: "books", label: "Books", href: "/timeline" },
+  { id: "manga", label: "Manga", href: "/manga/timeline" },
+];
+---
+
+<nav class="tswitch" aria-label="Choose a timeline">
+  {
+    tabs.map((t) => (
+      <a href={withBase(t.href)} aria-current={t.id === current ? "page" : undefined}>
+        {t.label}
+      </a>
+    ))
+  }
+</nav>
+
+<style>
+  .tswitch {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .tswitch a {
+    font-size: var(--text-sm);
+    color: var(--color-ink);
+    border: var(--hairline);
+    border-radius: 999px;
+    padding: 0.35em 1em;
+  }
+  .tswitch a:hover {
+    text-decoration: none;
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+  .tswitch a[aria-current="page"] {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-bg);
+  }
+</style>

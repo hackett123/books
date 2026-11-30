@@ -1,0 +1,125 @@
+{
+  "slug": "dragon-ball",
+  "title": "Dragon Ball",
+  "author": "Akira Toriyama",
+  "ended": true,
+  "anilistId": 30042,
+  "source": {
+    "page": "List of Dragon Ball chapters (series)",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 11,
+      "isbn": "9781569319208",
+      "cover": "/covers/manga/dragon-ball/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 12,
+      "to": 24,
+      "isbn": "9781569319215",
+      "cover": "/covers/manga/dragon-ball/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 25,
+      "to": 36,
+      "isbn": "9781569319222",
+      "cover": "/covers/manga/dragon-ball/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 37,
+      "to": 48,
+      "isbn": "9781569319239",
+      "cover": "/covers/manga/dragon-ball/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 49,
+      "to": 60,
+      "isbn": "9781569319246",
+      "cover": "/covers/manga/dragon-ball/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 61,
+      "to": 72,
+      "isbn": "9781569319253",
+      "cover": "/covers/manga/dragon-ball/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 73,
+      "to": 84,
+      "isbn": "9781569319260",
+      "cover": "/covers/manga/dragon-ball/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 85,
+      "to": 96,
+      "isbn": "9781569319277",
+      "cover": "/covers/manga/dragon-ball/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 97,
+      "to": 108,
+      "isbn": "9781569319284",
+      "cover": "/covers/manga/dragon-ball/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 109,
+      "to": 120,
+      "isbn": "9781569319291",
+      "cover": "/covers/manga/dragon-ball/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 121,
+      "to": 132,
+      "isbn": "9781569319192",
+      "cover": "/covers/manga/dragon-ball/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 133,
+      "to": 144,
+      "isbn": "9781591161554",
+      "cover": "/covers/manga/dragon-ball/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 145,
+      "to": 156,
+      "isbn": "9781591161486",
+      "cover": "/covers/manga/dragon-ball/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 157,
+      "to": 168,
+      "isbn": "9781591161691",
+      "cover": "/covers/manga/dragon-ball/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 169,
+      "to": 180,
+      "isbn": "9781591162971",
+      "cover": "/covers/manga/dragon-ball/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 181,
+      "to": 194,
+      "isbn": "9781591164579",
+      "cover": "/covers/manga/dragon-ball/16.webp"
+    }
+  ]
+}

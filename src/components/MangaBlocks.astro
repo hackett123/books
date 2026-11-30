@@ -1,0 +1,136 @@
+---
+// Stretches of manga reading as cards: the dates as vague as they really are,
+// the series, what got finished, and a few covers. Used by the manga timeline
+// and Year in Books. Pass `year` to explain stretches that run past it.
+import MangaCover from "./MangaCover.astro";
+import { endYear, plural, startYear, volumesLabel, whenLabel, type MangaBlock } from "../lib/manga";
+
+interface Props {
+  blocks: MangaBlock[];
+  year?: number;
+  heading?: "h2" | "h3";
+}
+const { blocks, year, heading: Heading = "h3" } = Astro.props;
+const SHOWN = 5;
+
+const items = blocks.map(({ series, session }) => {
+  const touched = series.volumes.filter((v) => v.from <= session.to && v.to >= session.from);
+  const picks = session.finished.length
+    ? touched.filter((v) => session.finished.includes(v.n))
+    : touched;
+  return {
+    series,
+    session,
+    covers: picks.slice(0, SHOWN),
+    more: Math.max(0, picks.length - SHOWN),
+    countedIn: year && endYear(session) !== year ? endYear(session) : null,
+    startedIn: year && startYear(session) < year && endYear(session) === year,
+  };
+});
+---
+
+<ol class="mblocks">
+  {
+    items.map(({ series, session, covers, more, countedIn, startedIn }) => (
+      <li class="mblock">
+        <p class="mblock__when">{whenLabel(session)}</p>
+        <div class="mblock__body">
+          <Heading class="mblock__title">
+            <a href={series.href}>{series.title}</a>
+          </Heading>
+          <p class="mblock__what">
+            {volumesLabel(session)} · ch. {session.from}–{session.to}
+          </p>
+          {countedIn && (
+            <p class="mblock__what">
+              {plural(session.finished.length, "volume")} counted in {countedIn}, when I finished
+            </p>
+          )}
+          {startedIn && <p class="mblock__what">Started in {startYear(session)}</p>}
+          <div class="mblock__covers">
+            {covers.map((v) => (
+              <a class="mblock__cover" href={`${series.href}#vol-${v.n}`} aria-label={`${series.title}, volume ${v.n}`}>
+                <MangaCover cover={v.cover} n={v.n} />
+              </a>
+            ))}
+            {more > 0 && (
+              <a class="mblock__more" href={series.href} aria-label={`${more} more volumes of ${series.title}`}>
+                +{more}
+              </a>
+            )}
+          </div>
+        </div>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .mblocks {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .mblock {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: var(--space-2) var(--space-5);
+    padding: var(--space-5) 0;
+    border-bottom: var(--hairline);
+  }
+  .mblock:last-child {
+    border-bottom: none;
+  }
+  .mblock__when {
+    margin: 0.2em 0 0;
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    color: var(--color-night);
+  }
+  .mblock__title {
+    margin: 0;
+    font-size: var(--text-lg);
+  }
+  .mblock__title a {
+    color: var(--color-ink);
+  }
+  .mblock__title a:hover {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  .mblock__what {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+  }
+  .mblock__covers {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+  }
+  .mblock__cover {
+    flex: 0 1 52px;
+    min-width: 0;
+    border-radius: var(--radius);
+    transition: transform var(--transition);
+  }
+  .mblock__cover:hover {
+    transform: translateY(-3px);
+  }
+  .mblock__cover:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  .mblock__more {
+    padding-left: var(--space-1);
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 36rem) {
+    .mblock {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

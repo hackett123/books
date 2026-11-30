@@ -1,0 +1,49 @@
+---
+// One manga volume's cover. BookCover's placeholder sets the whole title in
+// type, which can't fit at this size; here the volume number stands in.
+// Fills its container. Decorative: the surrounding link or caption names it.
+interface Props {
+  cover?: string;
+  n: number;
+  dim?: boolean;
+}
+const { cover, n, dim = false } = Astro.props;
+---
+
+{
+  cover ? (
+    <img class:list={["mcover", { "mcover--dim": dim }]} src={cover} alt="" width="320" height="480" loading="lazy" />
+  ) : (
+    <span class:list={["mcover", "mcover--blank", { "mcover--dim": dim }]} aria-hidden="true">
+      {n}
+    </span>
+  )
+}
+
+<style>
+  .mcover {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    background: var(--color-surface);
+  }
+  .mcover--blank {
+    display: grid;
+    place-items: center;
+    border: var(--hairline);
+    background: linear-gradient(160deg, var(--color-accent-soft), var(--color-surface));
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: var(--weight-bold);
+    color: var(--color-ink);
+  }
+  .mcover--dim {
+    filter: grayscale(1);
+    opacity: 0.4;
+    box-shadow: none;
+  }
+</style>

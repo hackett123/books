@@ -1,0 +1,111 @@
+{
+  "slug": "tokyo-ghoul",
+  "title": "Tokyo Ghoul",
+  "author": "Sui Ishida",
+  "ended": true,
+  "anilistId": 63327,
+  "source": {
+    "page": "List of Tokyo Ghoul chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 9,
+      "isbn": "9781421580364",
+      "cover": "/covers/manga/tokyo-ghoul/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 10,
+      "to": 19,
+      "isbn": "9781421580371",
+      "cover": "/covers/manga/tokyo-ghoul/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 20,
+      "to": 29,
+      "isbn": "9781421580388",
+      "cover": "/covers/manga/tokyo-ghoul/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 30,
+      "to": 39,
+      "isbn": "9781421580395",
+      "cover": "/covers/manga/tokyo-ghoul/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 40,
+      "to": 48,
+      "isbn": "9781421580401",
+      "cover": "/covers/manga/tokyo-ghoul/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 49,
+      "to": 58,
+      "isbn": "9781421580418",
+      "cover": "/covers/manga/tokyo-ghoul/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 59,
+      "to": 68,
+      "isbn": "9781421580425",
+      "cover": "/covers/manga/tokyo-ghoul/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 69,
+      "to": 79,
+      "isbn": "9781421580432",
+      "cover": "/covers/manga/tokyo-ghoul/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 80,
+      "to": 89,
+      "isbn": "9781421580449",
+      "cover": "/covers/manga/tokyo-ghoul/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 90,
+      "to": 100,
+      "isbn": "9781421580456",
+      "cover": "/covers/manga/tokyo-ghoul/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 101,
+      "to": 111,
+      "isbn": "9781421580463",
+      "cover": "/covers/manga/tokyo-ghoul/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 112,
+      "to": 121,
+      "isbn": "9781421580470",
+      "cover": "/covers/manga/tokyo-ghoul/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 122,
+      "to": 132,
+      "isbn": "9781421590424",
+      "cover": "/covers/manga/tokyo-ghoul/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 133,
+      "to": 143,
+      "isbn": "9781421590431",
+      "cover": "/covers/manga/tokyo-ghoul/14.webp"
+    }
+  ]
+}

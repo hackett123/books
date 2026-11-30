@@ -1,0 +1,217 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import MangaCover from "../../components/MangaCover.astro";
+import StarRating from "../../components/StarRating.astro";
+import { getMangaSeries, plural } from "../../lib/manga";
+import { withBase } from "../../lib/url";
+
+// Only what I've read or started: a series' other volumes are on its own page.
+const all = getMangaSeries();
+const totalRead = all.reduce((n, s) => n + s.readCount, 0);
+const shelves = all.map((s) => ({
+  ...s,
+  opened: s.volumes.filter((v) => v.state !== "unread"),
+  unread: s.volumes.filter((v) => v.state === "unread").length,
+  when: s.sessions.at(-1)?.when?.label ?? "Undated",
+}));
+---
+
+<BaseLayout title="Manga" description="The manga I've read, volume by volume.">
+  <section class="measure">
+    <p class="eyebrow">Volume by volume</p>
+    <h1>Manga</h1>
+    <p class="lede">
+      {plural(totalRead, "volume")} finished across {plural(all.length, "series")}. Pick any
+      volume to see its whole series, or follow the
+      <a href={withBase("/manga/timeline")}>manga timeline</a>.
+    </p>
+  </section>
+
+  {all.length === 0 && <p class="measure meta">Nothing logged yet.</p>}
+
+  {
+    shelves.map((s) => (
+      <section class="series" aria-labelledby={`s-${s.slug}`}>
+        <header class="series__head">
+          <div>
+            <h2 class="series__title" id={`s-${s.slug}`}>
+              <a href={s.href}>{s.title}</a>
+            </h2>
+            <p class="series__meta">
+              {s.author} · {s.when}
+              {s.status && ` · ${s.status}`}
+            </p>
+          </div>
+          <div class="series__count">
+            {s.rating && <StarRating rating={s.rating} size="0.85rem" />}
+            <span>
+              {s.readCount} of {plural(s.volumes.length, "volume")}
+            </span>
+          </div>
+        </header>
+        <ul class="row">
+          {s.opened.map((v) => (
+            <li>
+              <a
+                class="vol"
+                href={`${s.href}#vol-${v.n}`}
+                aria-label={
+                  `${s.title}, volume ${v.n}, ` +
+                  (v.state === "read" ? "read" : `${v.done} of ${v.total} chapters read`)
+                }
+              >
+                <span class="vol__cover"><MangaCover cover={v.cover} n={v.n} /></span>
+                {v.state === "partial" && (
+                  <span class="bar"><span style={`width:${(v.done / v.total) * 100}%`} /></span>
+                )}
+                <span class="vol__label">
+                  {v.n}
+                  {v.state === "partial" && <span> · {v.done}/{v.total} ch.</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+          {s.unread > 0 && (
+            <li>
+              <a class="unread" href={s.href} aria-label={`${s.title}: ${s.unread} unread, see all volumes`}>
+                {s.unread} unread →
+              </a>
+            </li>
+          )}
+        </ul>
+      </section>
+    ))
+  }
+</BaseLayout>
+
+<style>
+  .lede {
+    font-size: var(--text-lg);
+    color: var(--color-muted);
+  }
+  .series {
+    margin-top: var(--space-7);
+  }
+  .series__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-5);
+    padding-bottom: var(--space-3);
+    border-bottom: var(--hairline);
+  }
+  .series__title {
+    margin: 0;
+    font-size: var(--text-xl);
+  }
+  .series__title a {
+    color: var(--color-ink);
+  }
+  .series__title a:hover {
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  .series__meta,
+  .series__count {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+  }
+  .series__count {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .row {
+    --w: 72px;
+    list-style: none;
+    margin: 0;
+    padding: var(--space-4) 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(var(--w), 1fr));
+    gap: var(--space-4) var(--space-3);
+  }
+  .vol {
+    display: block;
+    color: var(--color-ink);
+    border-radius: var(--radius);
+  }
+  .vol:hover {
+    text-decoration: none;
+    color: var(--color-accent);
+  }
+  .vol:focus-visible,
+  .unread:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  .vol__cover {
+    display: block;
+    transition: transform var(--transition);
+  }
+  .vol:hover .vol__cover {
+    transform: translateY(-3px);
+  }
+  .vol__label {
+    display: block;
+    margin-top: var(--space-2);
+    font-size: var(--text-xs);
+    line-height: var(--leading-snug);
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar {
+    display: block;
+    height: 4px;
+    margin-top: var(--space-2);
+    border-radius: 999px;
+    background: var(--color-faint);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--color-accent);
+  }
+  .unread {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 2 / 3;
+    padding: var(--space-2);
+    border: 1px dashed var(--color-muted);
+    border-radius: var(--radius);
+    font-size: var(--text-xs);
+    line-height: var(--leading-snug);
+    text-align: center;
+    color: var(--color-ink);
+  }
+  .unread:hover {
+    text-decoration: none;
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  /* Phones: each series is one swipeable row, so a 30-volume series doesn't
+     bury the next one. The column width leaves a cover peeking in. */
+  @media (max-width: 40rem) {
+    .series {
+      margin-top: var(--space-6);
+    }
+    .row {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: 84px;
+      justify-content: start;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      scroll-padding-inline: var(--space-5);
+      margin-inline: calc(-1 * var(--space-5));
+      padding: var(--space-4) var(--space-5) var(--space-3);
+    }
+    .row li {
+      scroll-snap-align: start;
+    }
+  }
+</style>

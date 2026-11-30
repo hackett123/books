@@ -1,0 +1,283 @@
+{
+  "slug": "hunter-x-hunter",
+  "title": "Hunter x Hunter",
+  "author": "Yoshihiro Togashi",
+  "ended": false,
+  "anilistId": 30026,
+  "source": {
+    "page": "List of Hunter × Hunter chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 8,
+      "isbn": "9781591167532",
+      "cover": "/covers/manga/hunter-x-hunter/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 9,
+      "to": 17,
+      "isbn": "9781591167853",
+      "cover": "/covers/manga/hunter-x-hunter/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 18,
+      "to": 26,
+      "isbn": "9781591168492",
+      "cover": "/covers/manga/hunter-x-hunter/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 27,
+      "to": 35,
+      "isbn": "9781591169925",
+      "cover": "/covers/manga/hunter-x-hunter/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 36,
+      "to": 44,
+      "isbn": "9781421501840",
+      "cover": "/covers/manga/hunter-x-hunter/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 45,
+      "to": 54,
+      "isbn": "9781421501857",
+      "cover": "/covers/manga/hunter-x-hunter/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 55,
+      "to": 63,
+      "isbn": "9781421503325",
+      "cover": "/covers/manga/hunter-x-hunter/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 64,
+      "to": 73,
+      "isbn": "9781421506432",
+      "cover": "/covers/manga/hunter-x-hunter/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 74,
+      "to": 83,
+      "isbn": "9781421506449",
+      "cover": "/covers/manga/hunter-x-hunter/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 84,
+      "to": 93,
+      "isbn": "9781421506456",
+      "cover": "/covers/manga/hunter-x-hunter/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 94,
+      "to": 103,
+      "isbn": "9781421506463",
+      "cover": "/covers/manga/hunter-x-hunter/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 104,
+      "to": 115,
+      "isbn": "9781421506470",
+      "cover": "/covers/manga/hunter-x-hunter/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 116,
+      "to": 127,
+      "isbn": "9781421510699",
+      "cover": "/covers/manga/hunter-x-hunter/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 128,
+      "to": 139,
+      "isbn": "9781421510705",
+      "cover": "/covers/manga/hunter-x-hunter/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 140,
+      "to": 151,
+      "isbn": "9781421510712",
+      "cover": "/covers/manga/hunter-x-hunter/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 152,
+      "to": 163,
+      "isbn": "9781421510729",
+      "cover": "/covers/manga/hunter-x-hunter/16.webp"
+    },
+    {
+      "n": 17,
+      "from": 164,
+      "to": 175,
+      "isbn": "9781421510736",
+      "cover": "/covers/manga/hunter-x-hunter/17.webp"
+    },
+    {
+      "n": 18,
+      "from": 176,
+      "to": 187,
+      "isbn": "9781421514710",
+      "cover": "/covers/manga/hunter-x-hunter/18.webp"
+    },
+    {
+      "n": 19,
+      "from": 188,
+      "to": 199,
+      "isbn": "9781421517865",
+      "cover": "/covers/manga/hunter-x-hunter/19.webp"
+    },
+    {
+      "n": 20,
+      "from": 200,
+      "to": 211,
+      "isbn": "9781421517872",
+      "cover": "/covers/manga/hunter-x-hunter/20.webp"
+    },
+    {
+      "n": 21,
+      "from": 212,
+      "to": 223,
+      "isbn": "9781421517889"
+    },
+    {
+      "n": 22,
+      "from": 224,
+      "to": 235,
+      "isbn": "9781421517896",
+      "cover": "/covers/manga/hunter-x-hunter/22.webp"
+    },
+    {
+      "n": 23,
+      "from": 236,
+      "to": 247,
+      "isbn": "9781421517902",
+      "cover": "/covers/manga/hunter-x-hunter/23.webp"
+    },
+    {
+      "n": 24,
+      "from": 248,
+      "to": 260,
+      "isbn": "9781421522166",
+      "cover": "/covers/manga/hunter-x-hunter/24.webp"
+    },
+    {
+      "n": 25,
+      "from": 261,
+      "to": 270,
+      "isbn": "9781421525884",
+      "cover": "/covers/manga/hunter-x-hunter/25.webp"
+    },
+    {
+      "n": 26,
+      "from": 271,
+      "to": 280,
+      "isbn": "9781421530680",
+      "cover": "/covers/manga/hunter-x-hunter/26.webp"
+    },
+    {
+      "n": 27,
+      "from": 281,
+      "to": 290,
+      "isbn": "9781421538624",
+      "cover": "/covers/manga/hunter-x-hunter/27.webp"
+    },
+    {
+      "n": 28,
+      "from": 291,
+      "to": 300,
+      "isbn": "9781421542607",
+      "cover": "/covers/manga/hunter-x-hunter/28.webp"
+    },
+    {
+      "n": 29,
+      "from": 301,
+      "to": 310,
+      "isbn": "9781421542614",
+      "cover": "/covers/manga/hunter-x-hunter/29.webp"
+    },
+    {
+      "n": 30,
+      "from": 311,
+      "to": 320,
+      "isbn": "9781421552675",
+      "cover": "/covers/manga/hunter-x-hunter/30.webp"
+    },
+    {
+      "n": 31,
+      "from": 321,
+      "to": 330,
+      "isbn": "9781421558875",
+      "cover": "/covers/manga/hunter-x-hunter/31.webp"
+    },
+    {
+      "n": 32,
+      "from": 331,
+      "to": 340,
+      "isbn": "9781421559124",
+      "cover": "/covers/manga/hunter-x-hunter/32.webp"
+    },
+    {
+      "n": 33,
+      "from": 341,
+      "to": 350,
+      "isbn": "9781421592640",
+      "cover": "/covers/manga/hunter-x-hunter/33.webp"
+    },
+    {
+      "n": 34,
+      "from": 351,
+      "to": 360,
+      "isbn": "9781421599489",
+      "cover": "/covers/manga/hunter-x-hunter/34.webp"
+    },
+    {
+      "n": 35,
+      "from": 361,
+      "to": 370,
+      "isbn": "9781974703067",
+      "cover": "/covers/manga/hunter-x-hunter/35.webp"
+    },
+    {
+      "n": 36,
+      "from": 371,
+      "to": 380,
+      "isbn": "9781974708413",
+      "cover": "/covers/manga/hunter-x-hunter/36.webp"
+    },
+    {
+      "n": 37,
+      "from": 381,
+      "to": 390,
+      "isbn": "9781974715404",
+      "cover": "/covers/manga/hunter-x-hunter/37.webp"
+    },
+    {
+      "n": 38,
+      "from": 391,
+      "to": 400,
+      "isbn": "9781974758593",
+      "cover": "/covers/manga/hunter-x-hunter/38.webp"
+    },
+    {
+      "n": 39,
+      "from": 401,
+      "to": 410
+    }
+  ]
+}

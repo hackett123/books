@@ -1,0 +1,97 @@
+{
+  "slug": "death-note",
+  "title": "Death Note",
+  "author": "Tsugumi Ohba & Takeshi Obata",
+  "ended": true,
+  "anilistId": 30021,
+  "source": {
+    "page": "List of Death Note chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 7,
+      "isbn": "9781421501680",
+      "cover": "/covers/manga/death-note/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 8,
+      "to": 16,
+      "isbn": "9781421501697",
+      "cover": "/covers/manga/death-note/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 17,
+      "to": 25,
+      "isbn": "9781421501703",
+      "cover": "/covers/manga/death-note/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 26,
+      "to": 34,
+      "isbn": "9781421503318",
+      "cover": "/covers/manga/death-note/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 35,
+      "to": 43,
+      "isbn": "9781421506265",
+      "cover": "/covers/manga/death-note/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 44,
+      "to": 52,
+      "isbn": "9781421506272",
+      "cover": "/covers/manga/death-note/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 53,
+      "to": 61,
+      "isbn": "9781421506289",
+      "cover": "/covers/manga/death-note/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 62,
+      "to": 70,
+      "isbn": "9781421506296",
+      "cover": "/covers/manga/death-note/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 71,
+      "to": 79,
+      "isbn": "9781421506302",
+      "cover": "/covers/manga/death-note/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 80,
+      "to": 88,
+      "isbn": "9781421511559",
+      "cover": "/covers/manga/death-note/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 89,
+      "to": 98,
+      "isbn": "9781421511788",
+      "cover": "/covers/manga/death-note/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 99,
+      "to": 108,
+      "isbn": "9781421513270",
+      "cover": "/covers/manga/death-note/12.webp"
+    }
+  ]
+}

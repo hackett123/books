@@ -20,6 +20,8 @@ What you get out of the box:
   **"from your friends"** — books they loved that you haven't read.
 - **Timeline** (`/timeline`) — your reading history on an axis, with friends'
   reads overlaid.
+- **Manga** (`/manga`) — volumes read per series, a page per series, and its own
+  rough-dates timeline. Logged by command, not Goodreads; see [Manga](#manga).
 - Plus `/to-read` (the TBR pile, with a "pick my next read" button),
   `/favorites`, `/authors`, full-text search (Pagefind), RSS, print styles,
   dark mode, JSON-LD on reviews, and cover-morph view transitions.
@@ -84,7 +86,9 @@ it would keep *mine* and skip *yours* unless you clear first.)
   `src/data/quotes.json` to `[]`, and `src/data/enrichment.json` to `{}`
   (hand-entered / generated-for-my-books data);
 - reset `src/data/friends.json` to `[]` and delete `src/data/friends/*.json`
-  (or replace with your own friends — see [With friends](#with-friends)).
+  (or replace with your own friends — see [With friends](#with-friends));
+- reset `src/data/manga/log.json` and `src/data/manga/overrides.json` to `{}`,
+  and delete `src/data/manga/series/*.json` and `public/covers/manga/*`.
 
 ### 4. Install & pull in your books
 
@@ -133,6 +137,45 @@ hardcode the base.
 - Tune the whole look from `src/styles/tokens.css` (see
   [Where the design lives](#where-the-design-lives)); `/styleguide` previews
   every token + component.
+
+---
+
+## Manga
+
+Manga isn't on Goodreads, so it has its own log and command. It never counts
+toward book stats, authors, friend comparisons or the book timeline, and the
+nightly sync doesn't touch it. Year in Books shows it in a separate section.
+
+```bash
+npm run manga -- add "Death Note" --chapters 1-41 --when undated
+npm run manga -- add "Tokyo Ghoul" --volumes 1-14 --when 2022-2023
+npm run manga -- add "Jujutsu Kaisen" --all --when 2026-02 --alias jjk
+npm run manga -- progress csm --chapter 160 --when 2026-11   # or --volume 18
+npm run manga -- lookup hxh 290      # which volume is that? (saves nothing)
+npm run manga -- set jjk --rating 4.5 --status finished --note "..."
+npm run manga -- cover jjk 22 ./my-image.jpg
+npm run manga -- refresh             # new volumes + missing covers
+```
+
+- A chapter number means you've **finished** that chapter. Reading is saved as
+  chapter ranges, so a volume is read, partial or unread, and only fully read
+  volumes count.
+- `add` logs an exact range (also for rereads; `140-end` works). `progress`
+  continues from your furthest chapter and never fills earlier gaps. Both show
+  the result and ask first. `--dry-run` saves nothing; `--yes` skips the question.
+- `--when` can be rough: `2024`, `2022-2023`, `"early 2025"` (also mid, late,
+  spring, summer, fall), `2026-02`, `"Dec 2025 -> May 2026"`, `undated`. A
+  stretch that spans years appears in each, but its volumes count in the last.
+- Sources: Wikipedia (chapters per volume, English-edition ISBNs), AniList
+  (author, whether it has ended), Open Library (covers by ISBN, saved in
+  `public/covers/manga/`). If titles don't match or the chapters don't add up,
+  nothing is saved. Use `--page "Wikipedia page"`, `--part N` (Nth volume list
+  on the page) or `--anilist ID` to point it at the right series.
+- To fix wrong or missing chapter ranges, edit `src/data/manga/overrides.json`,
+  then run `refresh`. It stops if existing volumes would change; check the
+  list, then add `--force` to accept.
+- **Watch for web serials:** online and print editions can number chapters
+  differently. Check the preview before saving.
 
 ---
 

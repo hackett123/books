@@ -1,0 +1,132 @@
+{
+  "dragon-ball": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 194,
+        "when": {
+          "label": "Early 2024",
+          "start": "2024-01",
+          "end": "2024-04"
+        }
+      }
+    ],
+    "status": "finished"
+  },
+  "chainsaw-man": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 147,
+        "when": {
+          "label": "2024",
+          "start": "2024-01",
+          "end": "2024-12"
+        }
+      }
+    ],
+    "aliases": [
+      "csm"
+    ]
+  },
+  "assassination-classroom": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 180,
+        "when": {
+          "label": "Early 2025",
+          "start": "2025-01",
+          "end": "2025-04"
+        }
+      }
+    ],
+    "status": "finished"
+  },
+  "demon-slayer": {
+    "sessions": [
+      {
+        "from": 140,
+        "to": 205,
+        "when": {
+          "label": "Early 2025",
+          "start": "2025-01",
+          "end": "2025-04"
+        }
+      }
+    ],
+    "status": "finished"
+  },
+  "the-guy-she-was-interested-in-wasnt-a-guy-at-all": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 85,
+        "when": {
+          "label": "Summer 2025",
+          "start": "2025-06",
+          "end": "2025-08"
+        }
+      }
+    ],
+    "aliases": [
+      "tgswiiwagaa"
+    ]
+  },
+  "jujutsu-kaisen": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 271,
+        "when": {
+          "label": "Feb 2026",
+          "start": "2026-02",
+          "end": "2026-02"
+        }
+      }
+    ],
+    "status": "finished",
+    "aliases": [
+      "jjk"
+    ]
+  },
+  "tokyo-ghoul": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 143,
+        "when": {
+          "label": "2022–2023",
+          "start": "2022-01",
+          "end": "2023-12"
+        }
+      }
+    ],
+    "status": "finished"
+  },
+  "hunter-x-hunter": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 320,
+        "when": {
+          "label": "Dec 2025 → May 2026",
+          "start": "2025-12",
+          "end": "2026-05"
+        }
+      }
+    ],
+    "aliases": [
+      "hxh"
+    ]
+  },
+  "death-note": {
+    "sessions": [
+      {
+        "from": 1,
+        "to": 41,
+        "when": null
+      }
+    ]
+  }
+}

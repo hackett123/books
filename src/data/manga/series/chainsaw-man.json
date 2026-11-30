@@ -1,0 +1,178 @@
+{
+  "slug": "chainsaw-man",
+  "title": "Chainsaw Man",
+  "author": "Tatsuki Fujimoto",
+  "ended": true,
+  "anilistId": 105778,
+  "source": {
+    "page": "List of Chainsaw Man chapters",
+    "part": 1
+  },
+  "volumes": [
+    {
+      "n": 1,
+      "from": 1,
+      "to": 7,
+      "isbn": "9781974709939",
+      "cover": "/covers/manga/chainsaw-man/01.webp"
+    },
+    {
+      "n": 2,
+      "from": 8,
+      "to": 16,
+      "isbn": "9781974709946",
+      "cover": "/covers/manga/chainsaw-man/02.webp"
+    },
+    {
+      "n": 3,
+      "from": 17,
+      "to": 25,
+      "isbn": "9781974709953",
+      "cover": "/covers/manga/chainsaw-man/03.webp"
+    },
+    {
+      "n": 4,
+      "from": 26,
+      "to": 34,
+      "isbn": "9781974717279",
+      "cover": "/covers/manga/chainsaw-man/04.webp"
+    },
+    {
+      "n": 5,
+      "from": 35,
+      "to": 43,
+      "isbn": "9781974719228",
+      "cover": "/covers/manga/chainsaw-man/05.webp"
+    },
+    {
+      "n": 6,
+      "from": 44,
+      "to": 52,
+      "isbn": "9781974720712",
+      "cover": "/covers/manga/chainsaw-man/06.webp"
+    },
+    {
+      "n": 7,
+      "from": 53,
+      "to": 61,
+      "isbn": "9781974720965",
+      "cover": "/covers/manga/chainsaw-man/07.webp"
+    },
+    {
+      "n": 8,
+      "from": 62,
+      "to": 70,
+      "isbn": "9781974722785",
+      "cover": "/covers/manga/chainsaw-man/08.webp"
+    },
+    {
+      "n": 9,
+      "from": 71,
+      "to": 79,
+      "isbn": "9781974724048",
+      "cover": "/covers/manga/chainsaw-man/09.webp"
+    },
+    {
+      "n": 10,
+      "from": 80,
+      "to": 88,
+      "isbn": "9781974725359",
+      "cover": "/covers/manga/chainsaw-man/10.webp"
+    },
+    {
+      "n": 11,
+      "from": 89,
+      "to": 97,
+      "isbn": "9781974727117",
+      "cover": "/covers/manga/chainsaw-man/11.webp"
+    },
+    {
+      "n": 12,
+      "from": 98,
+      "to": 103,
+      "isbn": "9781974740581",
+      "cover": "/covers/manga/chainsaw-man/12.webp"
+    },
+    {
+      "n": 13,
+      "from": 104,
+      "to": 112,
+      "isbn": "9781974741021",
+      "cover": "/covers/manga/chainsaw-man/13.webp"
+    },
+    {
+      "n": 14,
+      "from": 113,
+      "to": 122,
+      "isbn": "9781974743582",
+      "cover": "/covers/manga/chainsaw-man/14.webp"
+    },
+    {
+      "n": 15,
+      "from": 123,
+      "to": 133,
+      "isbn": "9781974746408",
+      "cover": "/covers/manga/chainsaw-man/15.webp"
+    },
+    {
+      "n": 16,
+      "from": 134,
+      "to": 143,
+      "isbn": "9781974748747",
+      "cover": "/covers/manga/chainsaw-man/16.webp"
+    },
+    {
+      "n": 17,
+      "from": 144,
+      "to": 153,
+      "isbn": "9781974752690",
+      "cover": "/covers/manga/chainsaw-man/17.webp"
+    },
+    {
+      "n": 18,
+      "from": 154,
+      "to": 164,
+      "isbn": "9781974754939",
+      "cover": "/covers/manga/chainsaw-man/18.webp"
+    },
+    {
+      "n": 19,
+      "from": 165,
+      "to": 175,
+      "isbn": "9781974758548",
+      "cover": "/covers/manga/chainsaw-man/19.webp"
+    },
+    {
+      "n": 20,
+      "from": 176,
+      "to": 186,
+      "isbn": "9781974762231",
+      "cover": "/covers/manga/chainsaw-man/20.webp"
+    },
+    {
+      "n": 21,
+      "from": 187,
+      "to": 198,
+      "isbn": "9781974716463",
+      "cover": "/covers/manga/chainsaw-man/21.webp"
+    },
+    {
+      "n": 22,
+      "from": 199,
+      "to": 210,
+      "isbn": "9781974766512",
+      "cover": "/covers/manga/chainsaw-man/22.webp"
+    },
+    {
+      "n": 23,
+      "from": 211,
+      "to": 222,
+      "isbn": "9781974769698"
+    },
+    {
+      "n": 24,
+      "from": 223,
+      "to": 232
+    }
+  ]
+}

@@ -26,9 +26,11 @@ interface Props {
   years: number[]; // every year this person has reads, newest first
   books: YearBook[]; // this year's books (any order)
   basePath: string; // pager base, e.g. "/year" or "/friends/mic/year"
+  mangaOnlyYears?: number[]; // years with no books, so the pager names them right (owner only)
   linkAuthors?: boolean; // author names link to /authors/<slug> (owner only)
 }
-const { year, years, books: input, basePath, linkAuthors = false } = Astro.props;
+const { year, years, books: input, basePath, mangaOnlyYears = [], linkAuthors = false } = Astro.props;
+const yearTitle = (y: number) => `${y} in ${mangaOnlyYears.includes(y) ? "manga" : "books"}`;
 
 // Reading order, January onward.
 const books = input
@@ -111,7 +113,8 @@ const linkAttrs = (b: YearBook) =>
   )
 }
 
-<section class="bignums measure">
+{/* A manga-only year has no book numbers to show. */}
+<section class="bignums measure" hidden={books.length === 0}>
   {
     bigNumbers.map((n) => (
       <div class="bignum">
@@ -140,7 +143,7 @@ const linkAttrs = (b: YearBook) =>
   )
 }
 
-<Divider />
+{books.length > 0 && <Divider />}
 
 {
   monthGroups.map(([m, entries]) => (
@@ -185,12 +188,15 @@ const linkAttrs = (b: YearBook) =>
   ))
 }
 
+{/* Extra sections for the year (the owner's manga), above the pager. */}
+<slot />
+
 <nav class="pager measure" aria-label="Other years">
   {
     olderYear ? (
       <a class="pager__link" href={withBase(`${basePath}/${olderYear}`)}>
         <span class="meta">← Earlier</span>
-        <span>{olderYear} in books</span>
+        <span>{yearTitle(olderYear)}</span>
       </a>
     ) : (
       <span />
@@ -200,7 +206,7 @@ const linkAttrs = (b: YearBook) =>
     newerYear && (
       <a class="pager__link pager__link--right" href={withBase(`${basePath}/${newerYear}`)}>
         <span class="meta">Later →</span>
-        <span>{newerYear} in books</span>
+        <span>{yearTitle(newerYear)}</span>
       </a>
     )
   }
@@ -215,6 +221,9 @@ const linkAttrs = (b: YearBook) =>
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: var(--space-5);
     margin-top: var(--space-5);
+  }
+  .bignums[hidden] {
+    display: none;
   }
   .bignum {
     display: flex;
