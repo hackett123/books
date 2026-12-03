@@ -3,8 +3,17 @@
   "slug": "beylin",
   "userId": "160538290",
   "profileUrl": "https://www.goodreads.com/user/show/160538290",
-  "syncedAt": "2026-12-02T04:35:08.511Z",
+  "syncedAt": "2026-12-03T09:07:19.466Z",
   "read": [
+    {
+      "title": "This Inevitable Ruin (Dungeon Crawler Carl, #7)",
+      "author": "Matt Dinniman",
+      "rating": 3.25,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1760789256l/232497556.jpg",
+      "url": "https://www.goodreads.com/review/show/9019618841?utm_medium=api&utm_source=rss",
+      "dateRead": "2026-12-03",
+      "hasReview": false
+    },
     {
       "title": "If It Makes You Happy (Copper Run, Vermont, #1)",
       "author": "Julie Olivia",
@@ -1986,12 +1995,5 @@
       "hasReview": false
     }
   ],
-  "currentlyReading": [
-    {
-      "title": "This Inevitable Ruin (Dungeon Crawler Carl, #7)",
-      "author": "Matt Dinniman",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1760789256l/232497556._SY475_.jpg",
-      "url": "https://www.goodreads.com/review/show/9019618841?utm_medium=api&utm_source=rss"
-    }
-  ]
+  "currentlyReading": []
 }

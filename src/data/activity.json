@@ -1,5 +1,31 @@
 [
   {
+    "at": "2026-12-03T09:07:19.466Z",
+    "who": "Beylin",
+    "slug": "beylin",
+    "action": "finished",
+    "book": {
+      "title": "This Inevitable Ruin (Dungeon Crawler Carl, #7)",
+      "author": "Matt Dinniman",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1760789256l/232497556.jpg",
+      "url": "https://www.goodreads.com/review/show/9019618841?utm_medium=api&utm_source=rss"
+    },
+    "rating": 3.25
+  },
+  {
+    "at": "2026-12-03T09:07:13.190Z",
+    "who": null,
+    "slug": null,
+    "action": "finished",
+    "book": {
+      "title": "Pond",
+      "author": "Claire-Louise Bennett",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1428656359l/25333047.jpg",
+      "url": "https://www.goodreads.com/review/show/8914038719?utm_medium=api&utm_source=rss"
+    },
+    "rating": 3.75
+  },
+  {
     "at": "2026-11-25T18:00:02.979Z",
     "who": "Beylin",
     "slug": "beylin",
