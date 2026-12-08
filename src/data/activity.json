@@ -1,5 +1,18 @@
 [
   {
+    "at": "2026-12-08T19:35:19.855Z",
+    "who": "Beylin",
+    "slug": "beylin",
+    "action": "finished",
+    "book": {
+      "title": "And Now, Back to You (Heartstrings, #2)",
+      "author": "B.K. Borison",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1748482477l/217513554.jpg",
+      "url": "https://www.goodreads.com/review/show/9152411038?utm_medium=api&utm_source=rss"
+    },
+    "rating": 3.75
+  },
+  {
     "at": "2026-12-03T09:07:19.466Z",
     "who": "Beylin",
     "slug": "beylin",
