@@ -5317,6 +5317,17 @@
     "subjects": [],
     "firstPublishYear": 2018
   },
+  "hummingbird heartbreak|max walker": {
+    "title": "Hummingbird Heartbreak (The Gold Brothers #1)",
+    "author": "Max  Walker",
+    "found": true,
+    "olKey": "/works/OL34506114W",
+    "subjects": [],
+    "languages": [
+      "eng"
+    ],
+    "firstPublishYear": 2020
+  },
   "hunger|knut hamsun": {
     "title": "Hunger",
     "author": "Knut Hamsun",
@@ -7879,6 +7890,11 @@
       "spa"
     ],
     "firstPublishYear": 1983
+  },
+  "phoebe berman s gonna lose it|brooke averick": {
+    "title": "Phoebe Berman's Gonna Lose It",
+    "author": "Brooke Averick",
+    "found": false
   },
   "piranesi|susanna clarke": {
     "title": "Piranesi",
