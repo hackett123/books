@@ -1,5 +1,18 @@
 [
   {
+    "at": "2026-12-20T13:28:35.037Z",
+    "who": "Collin",
+    "slug": "collin",
+    "action": "finished",
+    "book": {
+      "title": "The Remains of the Day",
+      "author": "Kazuo Ishiguro",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1311092844l/12073240.jpg",
+      "url": "https://www.goodreads.com/review/show/4713553904?utm_medium=api&utm_source=rss"
+    },
+    "rating": 4
+  },
+  {
     "at": "2026-12-18T13:58:11.279Z",
     "who": "Beylin",
     "slug": "beylin",
