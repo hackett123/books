@@ -3,8 +3,17 @@
   "slug": "koran",
   "userId": "173598950",
   "profileUrl": "https://www.goodreads.com/user/show/173598950",
-  "syncedAt": "2026-12-22T15:03:07.831Z",
+  "syncedAt": "2026-12-23T14:57:11.520Z",
   "read": [
+    {
+      "title": "The Ex-Mas Holidays",
+      "author": "Zoe Allison",
+      "rating": 3,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1688419345l/75665897.jpg",
+      "url": "https://www.goodreads.com/review/show/9194860359?utm_medium=api&utm_source=rss",
+      "dateRead": "2026-12-23",
+      "hasReview": false
+    },
     {
       "title": "Two Can Play",
       "author": "Ali Hazelwood",
