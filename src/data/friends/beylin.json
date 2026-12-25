@@ -3,8 +3,17 @@
   "slug": "beylin",
   "userId": "160538290",
   "profileUrl": "https://www.goodreads.com/user/show/160538290",
-  "syncedAt": "2026-12-24T14:53:33.818Z",
+  "syncedAt": "2026-12-25T14:50:27.219Z",
   "read": [
+    {
+      "title": "Wreck the Halls",
+      "author": "Tessa Bailey",
+      "rating": 2.75,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1679456314l/75663742.jpg",
+      "url": "https://www.goodreads.com/review/show/9202681422?utm_medium=api&utm_source=rss",
+      "dateRead": "2026-12-25",
+      "hasReview": false
+    },
     {
       "title": "Season's Schemings (Cyclones Christmas, #1)",
       "author": "Katie Bailey",
